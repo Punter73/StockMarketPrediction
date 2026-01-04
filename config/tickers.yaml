@@ -1,0 +1,12 @@
+stock:
+  symbol: RELIANCE.NS
+
+index:
+  symbol: ^NSEI
+
+volatility:
+  symbol: ^INDIAVIX
+
+date_range:
+  start: 2010-01-01
+  end: 2024-12-31

@@ -1,0 +1,9 @@
+,0
+stock,RELIANCE.NS
+index,^NSEI
+vix,^INDIAVIX
+start_date,2010-01-01
+end_date,2024-12-31
+stock_rows,3699
+index_rows,3679
+vix_rows,3681
